@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Weather Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="app">
+    <h1>Weather dashboard</h1>
+
+    <form id="form" novalidate>
+      <label for="city" class="sr-only">City name</label>
+      <input type="text" id="city" placeholder="Search a city, e.g. Madurai" autocomplete="off" maxlength="60">
+      <button type="submit" id="search-btn">Search</button>
+    </form>
+
+    <p id="status" class="status" role="status" aria-live="polite"></p>
+
+    <section id="results" hidden>
+      <h2 class="sr-only">Current weather</h2>
+      <div id="current" class="current"></div>
+      <h2>5-day forecast</h2>
+      <div id="forecast" class="forecast"></div>
+    </section>
+  </main>
+</body>
+</html>
